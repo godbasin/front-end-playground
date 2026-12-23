@@ -3,6 +3,12 @@
 
 如果你访问不了，可以[来这里看](http://www.godbasin.com)哦~
 
+## 给阿猪做的 iOS 游戏
+
+[下班了喵](https://apps.apple.com/app/apple-store/id6849708743?pt=129989785&ct=kr_gh_play&mt=8) · 躲过老板，准时下班。  
+[有猫了喵](https://apps.apple.com/app/apple-store/id6847158600?pt=129989785&ct=kh_gh_play&mt=8) · 布置小屋，坐电车看海。  
+[看看两款游戏的实机画面](https://github.com/godbasin/kitty-games/blob/main/README.zh-CN.md)
+
 ## 最近更新
 - [《如何将真实债务项目重构成 AI 可维护项目》](https://godbasin.github.io/front-end-playground/ai/front-end/ai-refactor-with-agents.md)  
 - [《前端这几年--16.AI时代的开发》](https://godbasin.github.io/front-end-playground/front-end-work/front-end-days/about-front-end-16.md)  

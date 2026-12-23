@@ -14,6 +14,12 @@ footer: MIT Licensed | Copyright © 2021-present 被删
 
 <div style="text-align: center;">
 
+## 给阿猪做的 iOS 游戏
+
+[下班了喵](https://apps.apple.com/app/apple-store/id6849708743?pt=129989785&ct=kr_gh_play&mt=8) · 躲过老板，准时下班。  
+[有猫了喵](https://apps.apple.com/app/apple-store/id6847158600?pt=129989785&ct=kh_gh_play&mt=8) · 布置小屋，坐电车看海。  
+[看看两款游戏的实机画面](https://github.com/godbasin/kitty-games/blob/main/README.zh-CN.md)
+
 ## 最近更新
 
 [《如何将真实债务项目重构成 AI 可维护项目》](./ai/front-end/ai-refactor-with-agents.md)  
